@@ -1,0 +1,15 @@
+﻿ID,Título,Estado,Responsable,Épica,Puntos
+EP-01,Infraestructura híbrida y entornos,Product Backlog,Por asignar,,
+EP-02,Acceso por perfiles y segundo factor,Product Backlog,Por asignar,,
+EP-08,Auditoría y privacidad,Product Backlog,Por asignar,,
+EP-03,Agenda y admisión,Product Backlog,Por asignar,,
+EP-04,Historia clínica por episodio,Product Backlog,Por asignar,,
+EP-05,Informes e imágenes con hash,Product Backlog,Por asignar,,
+EP-06,Facturación PHP sin diagnósticos,Product Backlog,Por asignar,,
+EP-07,Captura local y sincronización,Product Backlog,Por asignar,,
+EP-09,Migración y conciliación de históricos,Product Backlog,Por asignar,,
+EP-10,Monitoreo y recuperación,Product Backlog,Por asignar,,
+S1-01,Entorno de prueba aislado y reproducible,Sprint Backlog,Darwin,EP-01,2
+S1-02,Acceso de admisión con segundo factor de prueba,Sprint Backlog,Darwin,EP-02,3
+S1-03,Registro de acceso sin contenido clínico,Sprint Backlog,Mariuxi,EP-08,2
+S1-04,Prueba de rechazo al consultar un informe clínico,Sprint Backlog,Mariuxi,EP-02,1

@@ -1,0 +1,5 @@
+Tarjeta,Prueba,Resultado esperado,Estado
+S1-01,P01,Entorno inicia desde configuración documentada,Planificada
+S1-02,P02,Admisión accede con factor válido y falla con factor incorrecto,Planificada
+S1-03,P03,Evento sin diagnósticos ni contenido clínico,Planificada
+S1-04,P04,Perfil de admisión no puede leer informe clínico,Planificada
